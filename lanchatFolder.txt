@@ -1,0 +1,84 @@
+
+frontend/
+│
+├── index.html
+│
+├── pages/
+│   ├── login.html
+│   ├── register.html
+│   ├── chat.html
+│   ├── contacts.html
+│   ├── profile.html
+│   └── settings.html
+│
+├── assets/
+│   │
+│   ├── css/
+│   │   ├── main.css
+│   │   ├── variables.css
+│   │   ├── reset.css
+│   │   │
+│   │   ├── components/
+│   │   │   ├── buttons.css
+│   │   │   ├── inputs.css
+│   │   │   ├── modals.css
+│   │   │   └── avatars.css
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── header.css
+│   │   │   ├── sidebar.css
+│   │   │   └── main-layout.css
+│   │   │
+│   │   └── pages/
+│   │       ├── login.css
+│   │       ├── register.css
+│   │       ├── chat.css
+│   │       ├── contacts.css
+│   │       ├── profile.css
+│   │       └── settings.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   │
+│   │   ├── config/
+│   │   │   └── api.config.js
+│   │   │
+│   │   ├── components/
+│   │   │   ├── header.js
+│   │   │   ├── sidebar.js
+│   │   │   ├── modal.js
+│   │   │   ├── avatar.js
+│   │   │   └── loading.js
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── login.js
+│   │   │   ├── register.js
+│   │   │   ├── chat.js
+│   │   │   ├── contacts.js
+│   │   │   ├── profile.js
+│   │   │   └── settings.js
+│   │   │
+│   │   ├── services/
+│   │   │   ├── api.service.js
+│   │   │   ├── auth.service.js
+│   │   │   ├── chat.service.js
+│   │   │   ├── contacts.service.js
+│   │   │   └── socket.service.js
+│   │   │
+│   │   ├── utils/
+│   │   │   ├── dom.js
+│   │   │   ├── validation.js
+│   │   │   ├── storage.js
+│   │   │   └── format-date.js
+│   │   │
+│   │   └── events/
+│   │       └── chat.events.js
+│   │
+│   ├── images/
+│   │   ├── logo.png
+│   │   ├── avatars/
+│   │   └── icons/
+│   │
+│   └── fonts/
+│
+└── README.md
